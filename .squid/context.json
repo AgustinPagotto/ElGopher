@@ -1,0 +1,10 @@
+[
+ {
+  "ID": 0,
+  "AliasCommand": "go=\"go run ./cmd/web\""
+ },
+ {
+  "ID": 1,
+  "AliasCommand": "docker-compose=\"docker compuose up -d\""
+ }
+]

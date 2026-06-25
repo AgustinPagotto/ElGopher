@@ -1,0 +1,9 @@
+[
+ {
+  "ID": 0,
+  "Title": "How to initiate the project",
+  "Body": "docker compose up -d\n\nsource .env\n\ngo run ./cmd/web\n\nThe app will be at http://localhost:4000.",
+  "CreatedAt": "2026-06-25T20:15:39.519163-03:00",
+  "UpdatedAt": "2026-06-25T20:15:39.519163-03:00"
+ }
+]
